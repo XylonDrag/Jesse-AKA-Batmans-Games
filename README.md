@@ -32,3 +32,11 @@ Made using Muse, used by Jesse's AI known as Jewel.
 - Loopit Games (Batjet, Aqua Driller): https://github.com/XylonDrag/Loopit-Games
 - Spider-Man Unlimited Rebuild: private / in development
 - Ground Fire Commercial: private / in development
+
+## All Discords
+- GroundFire: https://discord.gg/nQtkDfFS2K
+- Mortal Kombat Multiverse: https://discord.gg/nM4BUqdKeh
+- Operation Innerspace: https://discord.gg/3PVjB6qw9M
+- Batman's Bats: https://discord.gg/3Wva3dJNdv
+- Spawn's City: https://discord.gg/Ssb3d6BaKb
+- Jedi Knight — Dark Forces II: https://discord.gg/dxtZXEuPJ7
