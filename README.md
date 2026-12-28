@@ -23,7 +23,7 @@ Made using Muse, used by Jesse's AI known as Jewel.
 ## Operation Innerspace (v30)
 - Download: https://github.com/XylonDrag/Operation-Innerspace/releases/tag/v30
 - Website: https://xylondrag.github.io/Operation-Innerspace-Website/
-- Discord: https://discord.gg/3PVjB6qw9M
+- Discord: https://discord.gg/pSMR5qeMUq
 - YouTube: https://www.youtube.com/playlist?list=PLIYHkrnFS-fA
 - GitHub: https://github.com/XylonDrag/Operation-Innerspace
 
@@ -36,8 +36,8 @@ Made using Muse, used by Jesse's AI known as Jewel.
 ## All Discords
 - GroundFire: https://discord.gg/nQtkDfFS2K
 - Mortal Kombat Multiverse: https://discord.gg/nM4BUqdKeh
-- Operation Innerspace: https://discord.gg/3PVjB6qw9M
-- Batman's Bats: https://discord.gg/3Wva3dJNdv
+- Operation Innerspace: https://discord.gg/pSMR5qeMUq
+- Batman's Bats: https://discord.gg/NH7XwNVkxj
 - Spawn's City: https://discord.gg/Ssb3d6BaKb
 - Spider-man Spider Colony: https://discord.gg/4qd48Met4r
 - Jedi Knight — Dark Forces II: https://discord.gg/dxtZXEuPJ7
