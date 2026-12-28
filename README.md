@@ -8,13 +8,34 @@ Game created by Jesse Middleton A.K.A. Batman.
 Made using Muse, used by Jesse's AI known as Jewel.
 
 ## GroundFire
-- Download v583 APK (pCloud, primary): https://u.pcloud.link/publink/show?code=XZ47seJZxLL0Kd8NahbSK2mmyd0doud90W4KhREAmADmUDQ94J30
-- Mirror (Google Drive): https://drive.google.com/file/d/1-ULbt9zVq8ndlfADwX1cIaVLGsGXmLZq/view?usp=drivesdk
-- Release: https://github.com/XylonDrag/Groundfire/releases/tag/v583
+- Download v585 APK (pCloud): https://u.pcloud.link/publink/show?code=XZOkseJZpWs7PiI8D6Xklp1R5EqSOYIcg8eoE8x8BYK9maRPl7qJ
+- Release: https://github.com/XylonDrag/Groundfire/releases/tag/v585
 - Website: https://headless-lrwcxbeqmar-xylondraganthus-140f.wix-site-host.com
 - Discord: https://discord.gg/nQtkDfFS2K
 - YouTube: https://youtube.com/playlist?list=PLbbYCEgCrGnE
 - GitHub: https://github.com/XylonDrag/Groundfire
+
+### Updates v581 to v585
+**v581**
+- Cargo 1t per quantity
+- Green/Red Ranger Cars
+- Gyro sky up/down
+- Original scheme buttons
+- SEC TOGGLE all fitted
+- Preset CHOOSE FOLDER
+- Fill-empty freeze attempt
+
+**v582**
+- FPS/RAM readout + toggle
+
+**v583**
+- Garage hangar docking glitch attempt
+
+**v584**
+- Twin turrets top-centre shared or wings
+
+**v585**
+- Readout OFF by default
 
 ## Mortal Kombat Multiverse (V2)
 - Download V2 only: https://drive.google.com/drive/folders/17We4I64D9csTC376sVkype9G6CG8Vhv7
