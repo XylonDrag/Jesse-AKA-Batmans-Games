@@ -1,8 +1,8 @@
-# Jesse A.K.A. Batman's Games
+# Batman's Games and Mods
 
 **Website: https://xylondrag.github.io/Jesse-AKA-Batmans-Games/**
 
-All games by Jesse Middleton A.K.A. Batman in one place.
+All games and mods by Jesse Middleton A.K.A. Batman in one place.
 
 Game created by Jesse Middleton A.K.A. Batman.
 Made using Muse, used by Jesse's AI known as Jewel.
