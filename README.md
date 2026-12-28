@@ -38,6 +38,7 @@ Made using Muse, used by Jesse's AI known as Jewel.
 - Discord: https://discord.gg/JzYaEC9BSu
 - YouTube: https://youtube.com/playlist?list=PLvoffHnqpsQiTPIXXhT_d4eFIRNYBq44B
 - Software (pCloud): https://u.pcloud.link/publink/show?code=kZcsWBJZxIT9F8G83FXYYewwb3sy3QbVka3OpR5fXzl2l4Wz3SHy
+- Mods (pCloud): https://u.pcloud.link/publink/show?code=kZAvoWJZYg0TE9CLno7S5zcP09kwBLU2fhjwcNXV8BIpoex6FNq5
 
 ## All Discords
 - GroundFire: https://discord.gg/nQtkDfFS2K
