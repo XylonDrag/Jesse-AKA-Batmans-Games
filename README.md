@@ -33,6 +33,12 @@ Made using Muse, used by Jesse's AI known as Jewel.
 - Spider-Man Unlimited Rebuild: private / in development
 - Ground Fire Commercial: private / in development
 
+## Galaxy on Fire 2 Mods
+- Website: https://cylondraganthus.wixsite.com/jesse
+- Discord: https://discord.gg/JzYaEC9BSu
+- YouTube: https://youtube.com/playlist?list=PLvoffHnqpsQiTPIXXhT_d4eFIRNYBq44B
+- Software (pCloud): https://u.pcloud.link/publink/show?code=kZcsWBJZxIT9F8G83FXYYewwb3sy3QbVka3OpR5fXzl2l4Wz3SHy
+
 ## All Discords
 - GroundFire: https://discord.gg/nQtkDfFS2K
 - Mortal Kombat Multiverse: https://discord.gg/nM4BUqdKeh
@@ -41,3 +47,4 @@ Made using Muse, used by Jesse's AI known as Jewel.
 - Spawn's City: https://discord.gg/Ssb3d6BaKb
 - Spider-man Spider Colony: https://discord.gg/4qd48Met4r
 - Jedi Knight — Dark Forces II: https://discord.gg/dxtZXEuPJ7
+- Batman's Galaxy on Fire 2 Mods: https://discord.gg/JzYaEC9BSu
