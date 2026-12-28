@@ -39,4 +39,5 @@ Made using Muse, used by Jesse's AI known as Jewel.
 - Operation Innerspace: https://discord.gg/3PVjB6qw9M
 - Batman's Bats: https://discord.gg/3Wva3dJNdv
 - Spawn's City: https://discord.gg/Ssb3d6BaKb
+- Spider-man Spider Colony: https://discord.gg/4qd48Met4r
 - Jedi Knight — Dark Forces II: https://discord.gg/dxtZXEuPJ7
