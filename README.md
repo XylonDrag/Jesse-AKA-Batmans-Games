@@ -8,6 +8,9 @@ Game created by Jesse Middleton A.K.A. Batman.
 Made using Muse, used by Jesse's AI known as Jewel.
 
 ## GroundFire
+- Download v583 APK (pCloud, primary): https://u.pcloud.link/publink/show?code=XZ47seJZxLL0Kd8NahbSK2mmyd0doud90W4KhREAmADmUDQ94J30
+- Mirror (Google Drive): https://drive.google.com/file/d/1-ULbt9zVq8ndlfADwX1cIaVLGsGXmLZq/view?usp=drivesdk
+- Release: https://github.com/XylonDrag/Groundfire/releases/tag/v583
 - Website: https://headless-lrwcxbeqmar-xylondraganthus-140f.wix-site-host.com
 - Discord: https://discord.gg/nQtkDfFS2K
 - YouTube: https://youtube.com/playlist?list=PLbbYCEgCrGnE
